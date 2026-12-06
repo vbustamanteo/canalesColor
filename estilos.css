@@ -1,0 +1,19 @@
+/* Fuerza a que las celdas de la tabla no se desborden de la página */
+table {
+    width: 100%;
+    table-layout: fixed;
+}
+
+td, th {
+    max-width: 33%; /* Dividido equitativamente para tus 3 columnas de canales */
+    word-wrap: break-word;
+}
+
+/* Redimensiona la imagen al ancho real disponible de la columna */
+img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block;
+    margin: 0 auto;
+}
+
